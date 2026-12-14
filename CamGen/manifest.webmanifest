@@ -1,7 +1,7 @@
 {
-  "name": "CamGen Viewer",
-  "short_name": "CamGen",
-  "description": "Live view of your CamGen cameras, with their AI, from anywhere.",
+  "name": "Sangam Lens Viewer",
+  "short_name": "Sangam Lens",
+  "description": "Live view of your Sangam Lens cameras, with their AI, from anywhere.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
